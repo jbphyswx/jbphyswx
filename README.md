@@ -1,4 +1,4 @@
-## Hi there 👋
+## Jordan Benjamin
 
 <!--
 **jbphyswx/jbphyswx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+- 🔭 Atmospheric and Ocean Science
+
+## Current Projects
+- Single-column mixed-phased clouds calibrations
+- Machine-learning for cloud condensate distributions
+- Submesoscale ocean turbulence statistics
+---
